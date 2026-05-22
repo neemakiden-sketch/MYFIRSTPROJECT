@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)http://127.0.0.1:5500/index.html?fullname=&phone=&nextofkin=&kincontact=&address= -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neema Kiden Solomon</title>
+    <link rel="stylesheet" href="./Neema Kiden Solomon_files/style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Patient Registration Form</title></head>
+
+
+
+    
+    
+    
+
+<body>
+
+    <table width="100%" cellpadding="20">
+        <tbody><tr>
+            <td width="40%">
+                <img src="./Neema Kiden Solomon_files/PATIENT PHOTO.png">
+            </td><td width="60%">
+
+                <h2>Patient Registration Form</h2>
+
+                <form>
+
+                    <label>Full Name:</label><br>
+                    <input type="text" name="fullname"><br><br>
+
+                    <label>Phone Number:</label><br>
+                    <input type="tel" name="phone"><br><br>
+
+                    <label>Next of Kin:</label><br>
+                    <input type="text" name="nextofkin"><br><br>
+
+                    <label>Contact for Next of Kin:</label><br>
+                    <input type="tel" name="kincontact"><br><br>
+
+                    <label>Address of Patient:</label><br>
+                    <textarea name="address" rows="4" cols="30"></textarea><br><br>
+
+                    <input type="submit" value="Register Patient">
+
+                </form>
+
+            </td>
+    </tr></tbody></table>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
